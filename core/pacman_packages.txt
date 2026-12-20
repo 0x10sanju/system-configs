@@ -62,3 +62,6 @@ ttf-jetbrains-mono
 viu
 shellcheck
 
+# Grub
+inotify-tools
+
