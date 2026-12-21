@@ -61,6 +61,7 @@ ttf-jetbrains-mono
 # Others
 viu
 shellcheck
+git-graph
 
 # Grub
 inotify-tools
