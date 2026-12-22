@@ -51,7 +51,9 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
-font-family = JetBrains Mono
+
+# JetBrains Mono - requires "ttf-jetbrains-mono" from pacman
+font-family = Noto Sans Mono
 font-size = 12
 
 theme = Kitty Default
