@@ -58,11 +58,12 @@ podman-desktop
 adobe-source-code-pro-fonts
 ttf-jetbrains-mono
 
+# Grub
+inotify-tools
+
+
 # Others
 viu
 shellcheck
 git-graph
-
-# Grub
-inotify-tools
 
