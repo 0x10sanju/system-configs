@@ -4,16 +4,16 @@
 2. btrfs
 3. core
 4. ghostty
-5. zsh
+5. bash
 6. icons
 7. podman
-8. virtmanager
+8. virt-manager
 9. zellij
 10. gnome
 11. asus-keyboard
 
+## Others
 
-Others
-1. localstack-aws
-2. vscode
-3. neovim
+- localstack-aws
+- vscode
+- neovim
