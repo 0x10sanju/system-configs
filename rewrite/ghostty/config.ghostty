@@ -53,7 +53,8 @@
 
 
 # JetBrains Mono - requires "ttf-jetbrains-mono" from pacman
-font-family = Noto Sans Mono
+# FiraCode Nerd Font - requires "ttf-firacode-nerd" (preferred)
+font-family = FiraCode Nerd Font
 font-size = 12
 
 theme = Kitty Default
