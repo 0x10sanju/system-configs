@@ -1,0 +1,67 @@
+# Powerlevel10k-style prompt for Starship (needs a Nerd Font)
+
+add_newline = true
+
+format = """
+[╭─](fg:238)\
+[\uE0B2](fg:7)\
+[ \uF17C ](fg:232 bg:7)\
+[\uE0B0](fg:7 bg:4)\
+$directory\
+$git_branch\
+$git_status\
+[\uE0B0](fg:prev_bg)\
+$fill\
+$status\
+$cmd_duration\
+$time\
+[─╮](fg:238)
+[╰─](fg:238) """
+
+right_format = "[─╯](fg:238)"
+
+# ---- left side ----
+
+[directory]
+home_symbol = "\uF015 ~"
+truncation_length = 8
+truncate_to_repo = false
+format = "[ $path ](bold fg:254 bg:4)"
+
+[git_branch]
+format = "[\uE0B0](fg:prev_bg bg:2)[ \uF126 $branch ](fg:0 bg:2)"
+
+[git_status]
+format = "([\uE0B0](fg:prev_bg bg:3)[$all_status$ahead_behind ](fg:0 bg:3))"
+conflicted = " ~$count"
+stashed = " *$count"
+staged = " +$count"
+modified = " !$count"
+renamed = " »$count"
+deleted = " ✘$count"
+untracked = " ?$count"
+ahead = " ⇡$count"
+behind = " ⇣$count"
+diverged = " ⇣$behind_count ⇡$ahead_count"
+
+# ---- filler and right side ----
+
+[fill]
+symbol = "·"
+style = "fg:238"
+
+[status]
+disabled = false
+format = "$symbol"
+success_symbol = "[\uE0B2](fg:0)[ ✔ ](fg:2 bg:0)"
+symbol = "[\uE0B2](fg:1)[ ✘ ](fg:3 bg:1)"
+
+[cmd_duration]
+min_time = 3000
+format = "[\uE0B2](fg:3 bg:prev_bg)[ took $duration \uF252 ](fg:0 bg:3)"
+
+[time]
+disabled = false
+time_format = "%H:%M:%S"
+format = "[\uE0B2](fg:7 bg:prev_bg)[ at $time \uF017 ](fg:0 bg:7)[\uE0B0](fg:7)"
+

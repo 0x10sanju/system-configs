@@ -1,0 +1,28 @@
+#
+# ~/.bashrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+# history
+HISTSIZE=100000
+HISTFILESIZE=100000
+HISTCONTROL=ignoreboth:erasedups
+shopt -s histappend
+
+# aliases
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+
+# completions
+[[ -f /usr/share/bash-completion/bash_completion ]] && source /usr/share/bash-completion/bash_completion
+
+# prompt
+command -v starship >/dev/null && eval "$(starship init bash)"
+
+# line editor (suggestions, highlighting)
+if [[ -f /usr/lib/libflyline.so ]]; then
+  enable flyline 2>/dev/null || enable -f /usr/lib/libflyline.so flyline
+  flyline mouse --mode disabled
+fi
