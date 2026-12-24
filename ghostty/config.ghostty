@@ -10,3 +10,6 @@ theme = Kitty Default
 # Ligatures are on. Uncomment the next line to turn them off.
 # font-feature = -calt
 
+# Shift+drag always selects text, even if a program wants the mouse
+mouse-shift-capture = never
+

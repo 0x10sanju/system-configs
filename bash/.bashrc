@@ -29,6 +29,8 @@ command -v starship >/dev/null && eval "$(starship init bash)"
 # line editor (suggestions, highlighting)
 if [[ -f /usr/lib/libflyline.so ]]; then
   enable flyline 2>/dev/null || enable -f /usr/lib/libflyline.so flyline
-  flyline mouse --mode disabled
+  # flyline mouse capture: smart = clickable menus, disabled = no capture
+  # (in smart mode, the terminal's Shift+drag selects text)
+  flyline mouse --mode smart
 fi
 
