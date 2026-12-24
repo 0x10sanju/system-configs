@@ -11,6 +11,7 @@ man-pages
 lsof
 pv
 tree
+expac
 
 # Networking
 nmap
@@ -43,11 +44,16 @@ firefox
 flatpak
 spotify-launcher
 
+# Bash shell
+bash
+starship
+bash-completion
+
 # Zsh shell
-zsh
-zsh-completions
-zsh-autosuggestions
-zsh-syntax-highlighting
+## zsh
+## zsh-completions
+## zsh-autosuggestions
+## zsh-syntax-highlighting
 
 # Containers
 podman
@@ -55,6 +61,7 @@ podman-compose
 podman-desktop
 
 # Fonts
+ttf-firacode-nerd
 adobe-source-code-pro-fonts
 ttf-jetbrains-mono
 

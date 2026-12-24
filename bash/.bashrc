@@ -14,6 +14,10 @@ shopt -s histappend
 # aliases
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+alias rip='expac --timefmt='\''%Y-%m-%d %T'\'' '\''%l\t%n %v'\'' | sort | tail -200 | nl'
+
+# exports
+export LIBVIRT_DEFAULT_URI="qemu:///system"
 
 # completions
 [[ -f /usr/share/bash-completion/bash_completion ]] && source /usr/share/bash-completion/bash_completion
@@ -26,3 +30,4 @@ if [[ -f /usr/lib/libflyline.so ]]; then
   enable flyline 2>/dev/null || enable -f /usr/lib/libflyline.so flyline
   flyline mouse --mode disabled
 fi
+
