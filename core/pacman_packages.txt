@@ -12,6 +12,7 @@ lsof
 pv
 tree
 expac
+plocate
 
 # Networking
 nmap
@@ -26,6 +27,11 @@ ripgrep
 tokei
 fastfetch
 wl-clipboard
+
+# Monitoring tools
+btop
+nvtop
+radeontop
 
 # Editors
 zed
