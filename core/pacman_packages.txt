@@ -28,6 +28,7 @@ fastfetch
 wl-clipboard
 
 # Editors
+zed
 vim
 neovim
 
