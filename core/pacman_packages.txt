@@ -13,6 +13,7 @@ pv
 tree
 expac
 plocate
+openrgb
 
 # Networking
 nmap
