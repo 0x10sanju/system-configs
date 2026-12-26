@@ -80,4 +80,5 @@ inotify-tools
 viu
 shellcheck
 git-graph
+gimp
 
