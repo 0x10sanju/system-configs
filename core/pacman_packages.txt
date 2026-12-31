@@ -83,4 +83,6 @@ viu
 shellcheck
 git-graph
 gimp
+ollama-cuda
+gnome-system-monitor
 
