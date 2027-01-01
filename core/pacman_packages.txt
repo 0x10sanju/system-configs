@@ -77,6 +77,8 @@ ttf-jetbrains-mono
 # Grub
 inotify-tools
 
+# Gnome
+gnome-system-monitor
 
 # Others
 viu
@@ -84,5 +86,4 @@ shellcheck
 git-graph
 gimp
 ollama-cuda
-gnome-system-monitor
 
